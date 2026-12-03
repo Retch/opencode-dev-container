@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "projectActions": [
+    {
+      "id": "11a29b48-40f2-4cfe-9c21-68b6176659df",
+      "name": "Start Container",
+      "command": "./run.sh",
+      "icon": "play",
+      "platforms": [
+        "linux"
+      ]
+    }
+  ]
+}
