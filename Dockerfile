@@ -9,6 +9,9 @@ RUN dnf install -y \
         procps-ng \
         libatomic \
         chromium \
+        bubblewrap \
+        socat \
+        ripgrep \
     && dnf clean all
 
 ARG NODE_VERSION=24
